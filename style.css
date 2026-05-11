@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: antiquewhite;
+    padding: 15px;
+    background-image:url(./images/bg.jpg);
+}
+@font-face {
+    font-family:regular ;
+    src: url(./fonts/PlaywriteDESAS-Regular.ttf);
+}
+@font-face {
+    font-family: oswald;
+    src: url(./fonts/Oswald-Medium.ttf);
+}
+h1{
+    padding-top: 15px;
+    width: 100%;
+    height: 15vh;
+    border-radius: 20px 20px 20px 20px;
+    box-shadow: 2px 2px 15px black;
+    background-color: palevioletred;
+    color: antiquewhite;
+    text-align: center;
+    text-shadow: 5px 2px purple;
+    font-family: regular;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+   padding-top: 30px;
+   padding-left: 50px;
+   font-size: 30px;
+   font-family: oswald;
+}
+li{
+    list-style-type: disc;
+   list-style-position: inside;
+   
+}
